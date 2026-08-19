@@ -1,0 +1,11 @@
+body {
+    padding-top: 1rem;
+}
+
+.container {
+    max-width: 900px;
+}
+
+h1, h2 {
+    margin-top: 1rem;
+}
